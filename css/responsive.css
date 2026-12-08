@@ -1,0 +1,120 @@
+
+/* ==========================================
+   RESPONSIVE DESIGN
+========================================== */
+
+@media(max-width: 700px) {
+
+    .view {
+        padding: 65px 18px;
+    }
+
+    .login-card {
+        padding: 38px 23px 28px;
+    }
+
+    .brand-title {
+        letter-spacing: 3px;
+    }
+
+    .welcome-banner {
+        padding: 22px;
+    }
+
+    .welcome-banner h2 {
+        font-size: 18px;
+    }
+
+    .banner-flower {
+        font-size: 45px;
+    }
+
+    .world-grid {
+        grid-template-columns: repeat(2,minmax(0,1fr));
+        gap: 12px;
+    }
+
+    .world-card {
+        min-height: 185px;
+        padding: 19px 14px;
+    }
+
+    .card-title {
+        font-size: 16px;
+    }
+
+    .card-description {
+        line-height: 1.6;
+    }
+
+    .game-grid {
+        grid-template-columns: 1fr;
+        max-width: 420px;
+    }
+
+    .game-card {
+        padding: 23px;
+    }
+
+    .letter-paper {
+        padding: 35px 24px;
+    }
+
+    .letter-body {
+        font-size: 13px;
+        line-height: 2;
+    }
+
+    .envelope-stage {
+        height: 230px;
+    }
+
+    .envelope {
+        inset: 15px 0;
+    }
+
+    .music-toggle {
+        right: 12px;
+        bottom: 12px;
+        padding: 11px 14px;
+    }
+
+    .back-button {
+        top: 14px;
+        left: 14px;
+    }
+}
+
+@media(max-width: 380px) {
+
+    .world-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .world-card {
+        min-height: 160px;
+    }
+
+    .envelope-stage {
+        width: 290px;
+    }
+
+    .letter-paper {
+        padding: 30px 19px;
+    }
+
+    .script-heading {
+        font-size: 42px;
+    }
+
+}
+
+@media(prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+    }
+}

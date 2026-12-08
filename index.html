@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#fff0f6">
+
+    <title>Faqat sen — Feruza ♡</title>
+    <meta name="description" content="Feruzaga atalgan kichkina romantik dunyo.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Great+Vibes&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/envelope.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+    <div class="ambient-background"></div>
+    <div class="particles" id="particles"></div>
+
+    <!-- MAXFIY KIRISH -->
+    <main class="view active" id="loginView">
+        <div class="login-card glass">
+            <div class="brand-symbol">♡</div>
+
+            <p class="eyebrow">FAQAT SENGA ATALGAN DUNYO</p>
+            <h1 class="brand-title">FAQAT SEN</h1>
+
+            <div class="decorative-line"></div>
+
+            <h2 class="script-heading">Salom, go‘zalim...</h2>
+
+            <p class="description">
+                Men sen uchun kichkina bir dunyo yaratdim.
+                Bu yerda yuragimdagi eng samimiy hislarim yashiringan.
+            </p>
+
+            <form id="loginForm">
+                <label for="passwordInput">Maxfiy so‘zingni kirit</label>
+
+                <div class="input-wrapper">
+                    <input
+                        type="password"
+                        id="passwordInput"
+                        placeholder="Maxfiy so‘z..."
+                        autocomplete="off"
+                        required
+                    >
+                    <span class="input-heart">♡</span>
+                </div>
+
+                <button class="primary-button" type="submit">
+                    <span>Yuragimdagi dunyoga kirish</span>
+                    <span>♡</span>
+                </button>
+
+                <p class="error-message" id="loginError" aria-live="polite"></p>
+            </form>
+
+            <p class="login-footer">MEHR BILAN · FAQAT FERUZA UCHUN</p>
+        </div>
+    </main>
+
+
+    <!-- KONVERT -->
+    <main class="view" id="envelopeView">
+        <div class="envelope-heading">
+            <p class="eyebrow">YURAGIMDAN SENGA</p>
+            <h1 class="script-heading">Bu maktub faqat sen uchun...</h1>
+            <p>Ba’zi gaplarni aytishdan ko‘ra, yurakdan yozish osonroq.</p>
+        </div>
+
+        <button
+            class="envelope-stage"
+            id="envelopeButton"
+            aria-label="Sevgi maktubini ochish"
+        >
+            <div class="envelope">
+                <div class="envelope-back"></div>
+
+                <div class="letter-inside">
+                    <span class="letter-top">ENG AZIZIMGA</span>
+                    <strong>Feruzam</strong>
+                    <span class="letter-flower">✿</span>
+                    <small>Butun qalbim bilan...</small>
+                </div>
+
+                <div class="envelope-left"></div>
+                <div class="envelope-right"></div>
+                <div class="envelope-bottom"></div>
+                <div class="envelope-flap"></div>
+
+                <div class="wax-seal">
+                    <span>F</span>
+                </div>
+            </div>
+        </button>
+
+        <p class="envelope-instruction">
+            <span>✧</span> MUHRNI BOS VA MAKTUBNI OCH <span>✧</span>
+        </p>
+
+        <div class="envelope-caption">
+            Seni kichkina bir syurpriz kutmoqda ♡
+        </div>
+    </main>
+
+
+    <!-- SEVGI MAKTUBI -->
+    <main class="view" id="letterView">
+        <article class="letter-paper">
+
+            <div class="letter-top-decoration">✿ &nbsp; ♡ &nbsp; ✿</div>
+
+            <p class="eyebrow">YURAGIMDAN YOZILGAN MAKTUB</p>
+            <h1 class="script-heading">Feruzam, go‘zalim...</h1>
+
+            <div class="letter-divider"></div>
+
+            <div class="letter-body">
+                <p>
+                    Bilasanmi, ba’zan inson yuragidagi hislarni so‘z bilan
+                    ifodalashga qiynalar ekan. Men ham senga aytmoqchi
+                    bo‘lgan juda ko‘p gaplarimni ichimda saqlab yuraman.
+                </p>
+
+                <p>
+                    Men seni juda qattiq yaxshi ko‘raman. Sen men uchun
+                    shunchaki inson emassan. Sening tabassuming, ovozing,
+                    kulishing va borliging men uchun juda qadrli.
+                </p>
+
+                <p>
+                    Ba’zan xatolarim bilan ko‘nglingni og‘ritgan bo‘lsam,
+                    chin yurakdan afsusdaman. Buni shunchaki kechirim
+                    so‘rash uchun emas, qilgan xatolarimni anglaganim
+                    uchun aytyapman.
+                </p>
+
+                <p>
+                    Men mukammal emasman, lekin o‘z ustimda ishlashga,
+                    xatolarimni takrorlamaslikka va seni amallarim bilan
+                    qadrlashga harakat qilmoqchiman.
+                </p>
+
+                <p>
+                    Seni kechirishga majburlamoqchi emasman.
+                    Faqat qalbingda menga yana bir imkon bo‘lsa,
+                    bu ishonchni qadrlashni istayman.
+                </p>
+
+                <p class="letter-highlight">
+                    Sen men uchun juda qadrlisan, Feruzam.
+                    Buni hech qachon unutma.
+                </p>
+            </div>
+
+            <div class="letter-signature">
+                Seni juda yaxshi ko‘raman... <span>♡</span>
+            </div>
+
+            <button class="primary-button" data-go="home">
+                Kichkina dunyomga kirish <span>→</span>
+            </button>
+
+            <div class="letter-bottom">FAQAT SEN · DOIMO YURAGIMDASAN</div>
+        </article>
+    </main>
+
+
+    <!-- ASOSIY SAHIFA -->
+    <main class="view" id="homeView">
+
+        <header class="home-header">
+            <p class="eyebrow">SENING KICHKINA DUNYONGGA XUSH KELIBSAN</p>
+            <h1 class="script-heading">Feruzam ♡</h1>
+            <p>Bu dunyoning har bir burchagi sen uchun yaratilgan.</p>
+        </header>
+
+        <section class="welcome-banner glass">
+            <div>
+                <span class="eyebrow">BIR KICHKINA ESLATMA</span>
+                <h2>Sen tabassum qilishga loyiqsan.</h2>
+                <p>Bugun o‘zingga biroz mehr ber, go‘zalim. 🌷</p>
+            </div>
+
+            <div class="banner-flower">🌸</div>
+        </section>
+
+        <section class="world-grid">
+
+            <button class="world-card" data-go="games">
+                <span class="card-icon">🎮</span>
+                <span class="card-title">Quvnoq o‘yinlar</span>
+                <span class="card-description">
+                    Uchta qiziqarli o‘yin va shirin lahzalar
+                </span>
+                <span class="card-link">O‘YINLARNI BOSHLASH →</span>
+            </button>
+
+            <button class="world-card" data-go="song">
+                <span class="card-icon">🎵</span>
+                <span class="card-title">Senga atalgan qo‘shiq</span>
+                <span class="card-description">
+                    Faqat sen uchun yaratilgan qo‘shiq
+                </span>
+                <span class="card-link">TINGLASH →</span>
+            </button>
+
+            <button class="world-card" data-go="letters">
+                <span class="card-icon">💌</span>
+                <span class="card-title">Mening maktublarim</span>
+                <span class="card-description">
+                    Yuragimdagi aytilmagan gaplar
+                </span>
+                <span class="card-link">MAKTUBLARNI OCHISH →</span>
+            </button>
+
+            <button class="world-card" data-go="special">
+                <span class="card-icon">🌷</span>
+                <span class="card-title">Nega aynan sen?</span>
+                <span class="card-description">
+                    Nega men uchun alohida ekaning haqida
+                </span>
+                <span class="card-link">BILIB OLISH →</span>
+            </button>
+
+        </section>
+
+        <footer class="site-footer">
+            <span>Mehr bilan yaratildi</span>
+            <h2>FAQAT SEN ♡</h2>
+            <small>Har bir kichkina tafsilot sen uchun.</small>
+        </footer>
+    </main>
+
+
+    <!-- O‘YINLAR -->
+    <main class="view" id="gamesView">
+
+        <button class="back-button" data-go="home">← Orqaga</button>
+
+        <header class="section-heading">
+            <p class="eyebrow">SEN UCHUN OZGINA QUvonch</p>
+            <h1 class="script-heading">Keling, o‘ynaymiz!</h1>
+            <p>Qaysi o‘yinni tanlaysan, go‘zalim? ♡</p>
+        </header>
+
+        <section class="game-grid">
+
+            <button class="game-card" data-game="heart">
+                <span>💗</span>
+                <h2>Yuraklarni tut!</h2>
+                <p>Yurakchalarni yig‘ib, eng yuqori natijani ko‘rsat.</p>
+                <small>O‘YNASH →</small>
+            </button>
+
+            <button class="game-card" data-game="memory">
+                <span>🌸</span>
+                <h2>Muhabbat xotirasi</h2>
+                <p>Bir xil rasmlarni topib, juft kartalarni och.</p>
+                <small>O‘YNASH →</small>
+            </button>
+
+            <button class="game-card" data-game="quiz">
+                <span>💕</span>
+                <h2>Mehr sinovi</h2>
+                <p>Maxsus savollarga javob ber va yakuniy xabarni och.</p>
+                <small>O‘YNASH →</small>
+            </button>
+
+        </section>
+
+        <div class="game-area hidden" id="gameArea">
+            <button class="back-button" id="closeGame">
+                ← O‘yinlarga qaytish
+            </button>
+
+            <div id="gameContent"></div>
+        </div>
+    </main>
+
+
+    <!-- QO‘SHIQ -->
+    <main class="view" id="songView">
+
+        <button class="back-button" data-go="home">← Orqaga</button>
+
+        <div class="song-page">
+
+            <p class="eyebrow">FAQAT SEN UCHUN YARATILGAN QO‘SHIQ</p>
+
+            <div class="album-cover">
+                <span>🌹</span>
+                <div>FAQAT SEN</div>
+            </div>
+
+            <h1 class="script-heading">Feruzam</h1>
+            <p class="song-subtitle">Eng aziz insonimga atalgan qo‘shiq</p>
+
+            <div class="song-controls glass">
+                <p>FERUZAM — FAQAT SEN</p>
+                <span>Mehr bilan ♡</span>
+
+                <div class="song-progress">
+                    <div id="songProgress"></div>
+                </div>
+
+                <div class="song-time">
+                    <span id="songCurrent">0:00</span>
+                    <span id="songDuration">0:00</span>
+                </div>
+
+                <button class="play-button" id="songPlayButton">Ⅱ</button>
+
+                <label class="volume-label">
+                    Ovoz balandligi
+                    <input type="range" id="volumeControl"
+                           min="0" max="1" step="0.05" value="0.7">
+                </label>
+            </div>
+
+            <div class="song-lyrics">
+                <h2 class="script-heading">Qo‘shiq so‘zlari</h2>
+
+                <p>
+                    Har tun osmonga boqib, seni eslayman,<br>
+                    Yuragimdagi hislarni so‘zga aylayman.<br>
+                    Sen kulganingda yorishar butun olam,<br>
+                    Sen mening eng go‘zal orzumsan, Feruzam.
+                </p>
+
+                <p>
+                    Feruzam, Feruzam, yuragim sensan,<br>
+                    Minglab yulduzlar ichra eng yorqinimsan.<br>
+                    Kechir meni, go‘zalim, chin dildan so‘rayman,<br>
+                    Seni qadrlashni amalim bilan ko‘rsataman.
+                </p>
+            </div>
+        </div>
+    </main>
+
+
+    <!-- MAKTUBLAR -->
+    <main class="view" id="lettersView">
+
+        <button class="back-button" data-go="home">← Orqaga</button>
+
+        <header class="section-heading">
+            <h1 class="script-heading">Mening maktublarim 💌</h1>
+            <p>Senga atalgan kichkina maktublar.</p>
+        </header>
+
+        <div class="message-card glass">
+            <span>01 · KICHKINA ESLATMA</span>
+            <h2>Sen qadrlisan.</h2>
+            <p>
+                Ba’zan birgina tabassuming ham kimningdir kunini
+                go‘zal qilishi mumkin.
+            </p>
+        </div>
+
+        <div class="message-card glass">
+            <span>02 · YURAGIMDAN</span>
+            <h2>Rahmat, Feruzam.</h2>
+            <p>
+                Hayotimda borliging va menga his qilishni
+                o‘rgatganing uchun rahmat.
+            </p>
+        </div>
+    </main>
+
+
+    <!-- MAXSUS XABAR -->
+    <main class="view" id="specialView">
+
+        <button class="back-button" data-go="home">← Orqaga</button>
+
+        <div class="special-content">
+            <span class="special-flower">🌷</span>
+
+            <p class="eyebrow">SENGA ATALGAN MAXSUS XABAR</p>
+
+            <h1 class="script-heading">Nega aynan sen, Feruza?</h1>
+
+            <p>
+                Chunki sening o‘zingga xos tabassuming bor.
+                Chunki sening borliging men uchun qadrli.
+                Chunki men seni boshqalarga o‘xshaganing uchun emas,
+                aynan o‘zing bo‘lganing uchun yaxshi ko‘raman.
+            </p>
+
+            <h2>O‘zing bo‘lganing uchun rahmat. ♡</h2>
+        </div>
+    </main>
+
+
+    <!-- MUSIQA -->
+    <audio id="backgroundMusic" loop preload="auto">
+        <source src="assets/music/feruzam.mp3" type="audio/mpeg">
+    </audio>
+
+    <button class="music-toggle" id="musicToggle"
+            aria-label="Musiqani boshqarish">
+        <span id="musicIcon">♫</span>
+        <span id="musicLabel">Musiqani yoqish</span>
+    </button>
+
+    <script src="js/music.js"></script>
+    <script src="js/navigation.js"></script>
+    <script src="js/app.js"></script>
+
+</body>
+</html>

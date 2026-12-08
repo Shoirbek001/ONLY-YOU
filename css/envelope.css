@@ -1,0 +1,305 @@
+
+/* ==========================================
+   ONLY YOU — 3D ENVELOPE EXPERIENCE
+========================================== */
+
+#envelopeView {
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 35px;
+}
+
+.envelope-heading {
+    margin-bottom: 5px;
+}
+
+.envelope-heading h1 {
+    margin: 12px 0;
+}
+
+.envelope-heading > p:last-child {
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.envelope-stage {
+    width: min(390px, 85vw);
+    height: 260px;
+    position: relative;
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+    perspective: 1200px;
+    animation: floatingEnvelope 4s ease-in-out infinite;
+}
+
+.envelope {
+    position: absolute;
+    inset: 15px 0;
+    transform-style: preserve-3d;
+    filter: drop-shadow(0 22px 25px rgba(184,94,132,.22));
+}
+
+.envelope-back {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    border-radius: 10px;
+    background: linear-gradient(145deg,#f9c5d9,#e58aad);
+}
+
+.letter-inside {
+    position: absolute;
+    z-index: 2;
+    top: 10px;
+    left: 7%;
+    width: 86%;
+    height: 230px;
+    background: linear-gradient(145deg,#fffefd,#fff0f5);
+    border: 1px solid #f1d3df;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 0 20px rgba(160,80,120,.08);
+    transition: transform 1.3s cubic-bezier(.2,.75,.25,1);
+}
+
+.letter-top {
+    color: #bd829e;
+    letter-spacing: 3px;
+    font-size: 8px;
+}
+
+.letter-inside strong {
+    font-family: 'Great Vibes',cursive;
+    color: var(--pink-dark);
+    font-size: 43px;
+    font-weight: 400;
+    margin-top: 13px;
+}
+
+.letter-flower {
+    font-size: 24px;
+    margin: 10px 0;
+    color: var(--pink);
+}
+
+.letter-inside small {
+    font-size: 9px;
+    color: var(--muted);
+}
+
+.envelope-left,
+.envelope-right,
+.envelope-bottom {
+    position: absolute;
+    inset: 0;
+    z-index: 4;
+}
+
+.envelope-left {
+    background: linear-gradient(120deg,#e78eae,#f3b4ca);
+    clip-path: polygon(0 0,52% 50%,0 100%);
+}
+
+.envelope-right {
+    background: linear-gradient(240deg,#e68aaa,#f3b3c9);
+    clip-path: polygon(100% 0,48% 50%,100% 100%);
+}
+
+.envelope-bottom {
+    background: linear-gradient(145deg,#f2b1c9,#e989ad);
+    clip-path: polygon(0 100%,50% 46%,100% 100%);
+}
+
+.envelope-flap {
+    position: absolute;
+    inset: 0;
+    z-index: 6;
+    background: linear-gradient(160deg,#ffdfeb,#f1abc6);
+    clip-path: polygon(0 0,100% 0,50% 59%);
+    transform-origin: top center;
+    transition: transform .9s ease;
+    backface-visibility: hidden;
+}
+
+.wax-seal {
+    position: absolute;
+    z-index: 8;
+    width: 66px;
+    height: 66px;
+    left: 50%;
+    top: 47%;
+    transform: translate(-50%,-50%);
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    border: 3px solid rgba(255,255,255,.5);
+    background:
+        radial-gradient(circle at 30% 25%,#f9b1cd,#b94f80);
+    color: white;
+    font-family: 'Great Vibes',cursive;
+    font-size: 38px;
+    box-shadow:
+        0 5px 12px rgba(147,57,99,.2),
+        inset 0 2px 5px rgba(255,255,255,.35);
+    transition: opacity .4s, transform .5s;
+}
+
+.envelope-stage:hover .wax-seal {
+    box-shadow:
+        0 0 25px rgba(255,255,255,.8),
+        0 5px 15px rgba(147,57,99,.2);
+}
+
+.envelope-instruction {
+    color: #ad7c94;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    animation: instructionGlow 2s infinite alternate;
+}
+
+.envelope-instruction span {
+    color: var(--pink);
+    margin: 0 7px;
+}
+
+.envelope-caption {
+    margin-top: -23px;
+    font-family: 'Great Vibes',cursive;
+    font-size: 25px;
+    color: #bd83a0;
+}
+
+/* OPEN STATE */
+
+.envelope-stage.opened {
+    animation: none;
+    pointer-events: none;
+}
+
+.envelope-stage.opened .envelope-flap {
+    transform: rotateX(180deg);
+    z-index: 2;
+}
+
+.envelope-stage.opened .wax-seal {
+    opacity: 0;
+    transform: translate(-50%,-50%) scale(.3);
+}
+
+.envelope-stage.opened .letter-inside {
+    transform: translateY(-165px);
+    transition-delay: .55s;
+}
+
+.envelope-stage.opened .envelope {
+    filter: drop-shadow(0 25px 35px rgba(184,94,132,.3));
+}
+
+@keyframes floatingEnvelope {
+    0%,100% { transform: translateY(0) rotate(0deg); }
+    50% { transform: translateY(-10px) rotate(.5deg); }
+}
+
+@keyframes instructionGlow {
+    from { opacity: .55; }
+    to { opacity: 1; }
+}
+
+/* LETTER PAPER */
+
+#letterView {
+    justify-content: center;
+    align-items: center;
+    padding: 65px 20px;
+}
+
+.letter-paper {
+    width: min(100%, 690px);
+    padding: 50px 55px;
+    position: relative;
+    overflow: hidden;
+    border: 1px solid #f2d9e3;
+    border-radius: 8px;
+    background:
+        linear-gradient(rgba(255,255,255,.96),rgba(255,249,252,.96));
+    box-shadow: 0 25px 80px rgba(160,85,120,.13);
+    animation: paperReveal 1.1s ease both;
+}
+
+.letter-top-decoration {
+    text-align: center;
+    color: #df9ab6;
+    font-size: 22px;
+    margin-bottom: 30px;
+}
+
+.letter-paper > .eyebrow {
+    text-align: center;
+}
+
+.letter-paper > h1 {
+    text-align: center;
+    margin: 12px 0;
+}
+
+.letter-body {
+    margin-top: 30px;
+    color: #795b6c;
+    font-family: 'Playfair Display',serif;
+    font-size: 14px;
+    line-height: 2.15;
+}
+
+.letter-body p {
+    margin-bottom: 20px;
+}
+
+.letter-highlight {
+    color: var(--pink-dark);
+    font-weight: 600;
+}
+
+.letter-signature {
+    margin: 35px 0;
+    text-align: right;
+    color: var(--pink-dark);
+    font-family: 'Great Vibes',cursive;
+    font-size: 32px;
+}
+
+.letter-signature span {
+    display: block;
+    font-size: 25px;
+    text-align: right;
+}
+
+.letter-paper > .primary-button {
+    max-width: 300px;
+    margin: 25px auto 0;
+}
+
+.letter-bottom {
+    margin-top: 35px;
+    text-align: center;
+    color: #bd9baa;
+    font-size: 8px;
+    letter-spacing: 3px;
+}
+
+@keyframes paperReveal {
+    from {
+        opacity: 0;
+        transform: translateY(35px) scale(.97);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
